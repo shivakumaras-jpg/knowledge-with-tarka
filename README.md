@@ -1,2 +1,2 @@
 # knowledge-with-tarka
-Mobile-first active-recall &amp; explanation-verification web app for Indian competitive exams (UPSC, GATE, NEET/JEE, SSC). Built with FastAPI, SQLite (WAL), and schema-validated LLM pipelines featuring SHA-256 reference deduplication, streaming upload guards, multilingual voice UI, and OAuth credit management.
+Mobile-first active-recall &amp; explanation-verification web app for Indian competitive exams and collage exams and also for clearing the concept by answering the AI which is ask some questions according to the hardness level . Built with FastAPI, SQLite (WAL), and schema-validated LLM pipelines featuring SHA-256 reference deduplication, streaming upload guards, multilingual voice UI, and OAuth credit management.
